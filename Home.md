@@ -2,7 +2,8 @@ Welcome to the golang-collection wiki!
 
 ![Go](https://raw.githubusercontent.com/zelenko/go/master/00_web/pub/img/toby.jpg)
 
-Sample [.travis.yml](https://github.com/GoogleCloudPlatform/golang-samples/blob/master/.travis.yml) file.
+* Sample [.travis.yml](https://github.com/GoogleCloudPlatform/golang-samples/blob/master/.travis.yml) file
+* Another [sample](https://github.com/atotto/travisci-golang-example/blob/master/.travis.yml)
 
 # Simple Golang examples
 
