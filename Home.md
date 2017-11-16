@@ -1,9 +1,8 @@
 Welcome to the golang-collection wiki!
 
-![Go](https://raw.githubusercontent.com/zelenko/golang-collection/master/web/pub/img/toby.jpg)
+![Go](https://raw.githubusercontent.com/zelenko/go/master/00_web/pub/img/toby.jpg)
 
-
-https://goreportcard.com/report/github.com/zelenko/go
+Sample [.travis.yml](https://github.com/GoogleCloudPlatform/golang-samples/blob/master/.travis.yml) file.
 
 # Simple Golang examples
 
