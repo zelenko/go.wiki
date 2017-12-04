@@ -9,3 +9,4 @@ Welcome to the golang-collection wiki!
 
 [![Go Report Card](https://goreportcard.com/badge/zelenko/go)](https://goreportcard.com/report/zelenko/go)
 [![Build Status](https://img.shields.io/travis/zelenko/go/master.svg)](https://github.com/zelenko/go/tree/master)
+[![Twitter](https://img.shields.io/badge/twitter-@vzelenko-blue.svg?style=flat)](http://twitter.com/vzelenko)
