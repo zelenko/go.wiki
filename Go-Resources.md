@@ -6,3 +6,4 @@
 *  **Generate PDF:** [https://github.com/signintech/gopdf](https://github.com/signintech/gopdf)
 * **RSS:** [https://github.com/mmcdole/gofeed](https://github.com/mmcdole/gofeed)
 * **File Upload:** [https://github.com/astaxie/build-web-application-with-golang/blob/master/en/04.5.md](https://github.com/astaxie/build-web-application-with-golang/blob/master/en/04.5.md)
+* **LDAP:** [https://github.com/mmitton/ldap](https://github.com/mmitton/ldap)
