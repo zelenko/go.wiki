@@ -1,0 +1,8 @@
+# Go Programs and Apps
+* **Go Programs and Apps"** [http://go-lang.cat-v.org/go-code](http://go-lang.cat-v.org/go-code)
+* **Who is using Go?** https://github.com/golang/go/wiki/GoUsers
+* **Stream music using Go:** [nf/goplayer](https://github.com/nf/goplayer/blob/master/player.go)
+* **Reading Excel files:** [https://github.com/tealeg/xlsx](https://github.com/tealeg/xlsx)
+*  **Generate PDF:** [https://github.com/signintech/gopdf](https://github.com/signintech/gopdf)
+* **RSS:** [https://github.com/mmcdole/gofeed](https://github.com/mmcdole/gofeed)
+* **File Upload:** [https://github.com/astaxie/build-web-application-with-golang/blob/master/en/04.5.md](https://github.com/astaxie/build-web-application-with-golang/blob/master/en/04.5.md)
