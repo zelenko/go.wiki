@@ -1,0 +1,5 @@
+* [XMLHttpRequest/open](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/open)
+* [Using XMLHttpRequest](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/Using_XMLHttpRequest)
+* [HTTP Methods](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods)
+* [Client side web APIs](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction)
+* [JSON](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON)
