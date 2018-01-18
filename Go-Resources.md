@@ -11,3 +11,9 @@
 * **Go Libraries:** [https://golanglibs.com/top?q=cms](https://golanglibs.com/top?q=cms)
 * **Go Libraries:** [http://go-search.org/](http://go-search.org/search?q=content)
 * **Web Frameworks:** [https://golanglibs.com/category/web-framework?sort=top](https://golanglibs.com/category/web-framework?sort=top)
+
+# Idiomatic Go
+* https://about.sourcegraph.com/go/idiomatic-go/
+* http://idiomaticgo.com/post/testing/idiomatic-go-tests/
+* https://pocketgophers.com/idiomatic-go/
+* https://golang.org/doc/effective_go.html
