@@ -13,6 +13,7 @@
 * **Web Frameworks:** [https://golanglibs.com/category/web-framework?sort=top](https://golanglibs.com/category/web-framework?sort=top)
 
 # Idiomatic Go
+Use established conventions for programming in Go, such as naming, formatting, program construction, and so on, so that programs you write will be easy for other Go programmers to understand.
 * https://about.sourcegraph.com/go/idiomatic-go/
 * http://idiomaticgo.com/post/testing/idiomatic-go-tests/
 * https://pocketgophers.com/idiomatic-go/
