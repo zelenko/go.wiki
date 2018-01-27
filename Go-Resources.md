@@ -22,3 +22,5 @@ Save yourself some time.  Do not reinvent the wheel.  Use existing open source l
 * **Go Libraries:** [https://golanglibs.com/top?q=cms](https://golanglibs.com/top?q=cms)
 * **Go Libraries:** [http://go-search.org/](http://go-search.org/search?q=content)
 * **Awesome Go:** [https://awesome-go.com/](https://awesome-go.com/)
+
+Copyright © 2018 Zelenko
