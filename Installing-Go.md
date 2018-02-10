@@ -82,3 +82,6 @@ After [downloading](https://golang.org/dl/) and installing, specify where the co
 
 Check existing variables `go env`.  Check current version `go version`.
 
+## Installing golint
+`go get -u github.com/golang/lint/golint`
+`go build github.com/golang/lint/golint`
