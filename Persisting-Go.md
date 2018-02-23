@@ -1,6 +1,6 @@
 
 # Persisting
-Start your go app when the server starts.
+Start your go app when the server starts.  In other word _daemonize_ your golang program.
 
 ## Systemd
 `cd /etc/systemd/system/`
