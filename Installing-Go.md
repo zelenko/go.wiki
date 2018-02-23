@@ -15,31 +15,6 @@ Packages are downloaded into folder specified in the `$GOPATH` system varible:
 The 'go get' command requires that the `git` is [installed](https://git-scm.com/download/win) on Windows.
 
 ---
-## Systemd
-`cd /etc/systemd/system/`
-
-`nano golang.service`
-
-```
-[Unit]
-Description=Go Server
-
-[Service]
-ExecStart=/var/www/web
-WorkingDirectory=/var/www/
-User=root
-Group=root
-Restart=always
-
-[Install]
-WantedBy=multi-user.target
-```
-
-### Start the service
-* `systemctl enable golang.service`
-* `systemctl start golang.service`
-* `systemctl status golang.service`
-* `systemctl stop golang.service`
 
 ## Build on Linux
 * `export GOPATH=/var/go/web/`
