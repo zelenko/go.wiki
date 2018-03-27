@@ -29,6 +29,7 @@ Save yourself some time.  Do not reinvent the wheel.  Use existing open source l
 * **Go Libraries:** [https://golanglibs.com/top?q=cms](https://golanglibs.com/top?q=cms)
 * **Go Libraries:** [http://go-search.org/](http://go-search.org/search?q=content)
 * **Awesome Go:** [https://awesome-go.com/](https://awesome-go.com/)
+* **Golang Powered Robotics** [https://gobot.io/documentation/platforms/](https://gobot.io/documentation/platforms/)
 
 ## Learn Go
 * https://github.com/golang/go/wiki/Learn
