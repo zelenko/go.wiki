@@ -11,6 +11,12 @@
 * **Web Frameworks:** [https://golanglibs.com/category/web-framework?sort=top](https://golanglibs.com/category/web-framework?sort=top)
 * **Go syntax and features:** [https://github.com/a8m/go-lang-cheat-sheet](https://github.com/a8m/go-lang-cheat-sheet)
 
+### Systems
+* **QOR: the SDK for E-Commerce & CMS development, written in Go** [https://getqor.com/en](https://getqor.com/en)
+* **Buffalo A Go web development eco-system** [https://gobuffalo.io/en](https://gobuffalo.io/en)
+* **The world’s fastest framework for building websites** [https://gohugo.io/](https://gohugo.io/)
+* **a tour of Go** [https://tour.golang.org](https://tour.golang.org)
+
 # Idiomatic Go
 Use _established conventions_ for programming in Go, such as **naming**, **formatting**, **program construction**, and so on, so that programs you write will be _easy_ for other Go programmers to understand.
 * https://about.sourcegraph.com/go/idiomatic-go/
