@@ -21,3 +21,7 @@ Working on core infrastructure and user facing applications.
 ## Documentation
 * https://zealdocs.org/download.html#windows
 * http://devdocs.io/
+
+## Converting stuff
+* http://www.catonmat.net/
+* https://onlinerandomtools.com/generate-random-password
