@@ -1,10 +1,11 @@
-## Libraries
-Save yourself some time.  Do not reinvent the wheel.  Use existing open source libraries in your projects.
-* **Go Libraries:** [https://golanglibs.com/top?q=cms](https://golanglibs.com/top?q=cms)
-* **Go Libraries:** [http://go-search.org/](http://go-search.org/search?q=content)
-* **Awesome Go:** [https://awesome-go.com/](https://awesome-go.com/)
-* **Golang Powered Robotics** [https://gobot.io/documentation/platforms/](https://gobot.io/documentation/platforms/)
-* **gowalker.org** [https://gowalker.org/](https://gowalker.org/) Type to search 338,484 Go projects
+Libraries | Descriptions
+:---| ---
+[golanglibs.com](https://golanglibs.com/top?q=cms) | Go libraries and apps.  Trending, Popular, and Random
+[go-search.org](http://go-search.org/search?q=content) | GS mainly aims at searching function other than hosting the documents.
+[awesome&#x2011;go.com](https://awesome-go.com/) | A curated list of awesome Go frameworks, libraries and software.
+[gobot.io](https://gobot.io/documentation/platforms/) | Go, Robot, Go! Golang Powered Robotics Next generation robotics/IoT framework with support for 34 different platforms. Gobot has an extensible system for connecting to hardware devices. The following robotics and physical computing platforms are currently supported.
+[gowalker.org](https://gowalker.org/) | Type to search 338,484 Go projects
+
 
 ### Go Programs and Apps
 * **Go by Example** [https://gobyexample.com/](https://gobyexample.com/)
