@@ -1,3 +1,11 @@
+## Libraries
+Save yourself some time.  Do not reinvent the wheel.  Use existing open source libraries in your projects.
+* **Go Libraries:** [https://golanglibs.com/top?q=cms](https://golanglibs.com/top?q=cms)
+* **Go Libraries:** [http://go-search.org/](http://go-search.org/search?q=content)
+* **Awesome Go:** [https://awesome-go.com/](https://awesome-go.com/)
+* **Golang Powered Robotics** [https://gobot.io/documentation/platforms/](https://gobot.io/documentation/platforms/)
+* **gowalker.org** [https://gowalker.org/](https://gowalker.org/) Type to search 338,484 Go projects
+
 ### Go Programs and Apps
 * **Go by Example** [https://gobyexample.com/](https://gobyexample.com/)
 * **Go Programs and Apps"** [http://go-lang.cat-v.org/go-code](http://go-lang.cat-v.org/go-code)
@@ -23,13 +31,6 @@ Use _established conventions_ for programming in Go, such as **naming**, **forma
 * http://idiomaticgo.com/post/testing/idiomatic-go-tests/
 * https://pocketgophers.com/idiomatic-go/
 * https://golang.org/doc/effective_go.html
-
-## Libraries
-Save yourself some time.  Do not reinvent the wheel.  Use existing open source libraries in your projects.
-* **Go Libraries:** [https://golanglibs.com/top?q=cms](https://golanglibs.com/top?q=cms)
-* **Go Libraries:** [http://go-search.org/](http://go-search.org/search?q=content)
-* **Awesome Go:** [https://awesome-go.com/](https://awesome-go.com/)
-* **Golang Powered Robotics** [https://gobot.io/documentation/platforms/](https://gobot.io/documentation/platforms/)
 
 ## Learn Go
 * https://github.com/golang/go/wiki/Learn
