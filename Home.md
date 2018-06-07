@@ -5,6 +5,7 @@ Libraries | Descriptions
 [awesome&#x2011;go.com](https://awesome-go.com/) | A curated list of awesome Go frameworks, libraries and software.
 [gobot.io](https://gobot.io/documentation/platforms/) | Go, Robot, Go! Golang Powered Robotics Next generation robotics/IoT framework with support for 34 different platforms. Gobot has an extensible system for connecting to hardware devices. The following robotics and physical computing platforms are currently supported.
 [gowalker.org](https://gowalker.org/) | Type to search 338,484 Go projects
+[go.libhunt.com](https://go.libhunt.com/) | A curated list of awesome Go packages, frameworks and resources
 
 
 ### Go Programs and Apps
