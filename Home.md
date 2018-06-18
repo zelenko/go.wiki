@@ -1,5 +1,6 @@
 Libraries | Descriptions
 :---| ---
+[Go Projects](https://github.com/golang/go/wiki/Projects) | List of useful resources
 [golanglibs.com](https://golanglibs.com/top?q=cms) | Go libraries and apps.  Trending, Popular, and Random
 [go-search.org](http://go-search.org/search?q=content) | GS mainly aims at searching function other than hosting the documents.
 [awesome&#x2011;go.com](https://awesome-go.com/) | A curated list of awesome Go frameworks, libraries and software.
