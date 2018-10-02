@@ -1,4 +1,4 @@
-How to create JSON object:
+How to create JSON object in Go:
 ```GO
 package main
 
@@ -10,7 +10,7 @@ import (
 func main() {
 	data := make(map[string]interface{})
 	data["name"] = "John Doe"
-	data["title"] = "Front End Developer"
+	data["title"] = "Golang Developer"
 	data["phone"] = map[string]interface{}{
 		"mobil":  "123-456-799",
 		"office": "964-587-154",
@@ -33,6 +33,40 @@ The result is:
         "mobil": "123-456-799",
         "office": "964-587-154"
     },
-    "title": "Front End Developer"
+    "title": "Golang Developer"
+}
+```
+
+The same thing with formatting:
+```GO
+package main
+
+import (
+	"bytes"
+	"encoding/json"
+	"fmt"
+)
+
+func main() {
+	data := make(map[string]interface{})
+	data["name"] = "John Doe"
+	data["title"] = "Golang Developer"
+	data["phone"] = map[string]interface{}{
+		"mobil":  "123-456-799",
+		"office": "964-587-154",
+	}
+	data["email"] = "hi@example.com"
+	jsonData, err := json.Marshal(data)
+	if err != nil {
+		fmt.Println(err.Error())
+		return
+	}
+	var out bytes.Buffer
+	err = json.Indent(&out, jsonData, "", "  ")
+	if err != nil {
+		fmt.Println(err.Error())
+		return
+	}
+	fmt.Println(string(out.Bytes()))
 }
 ```
