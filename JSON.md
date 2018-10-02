@@ -1,5 +1,5 @@
 How to create JSON object in Go:
-```GO
+```go
 package main
 
 import (
@@ -38,7 +38,7 @@ The result is:
 ```
 
 The same thing with formatting:
-```GO
+```go
 package main
 
 import (
