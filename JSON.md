@@ -24,3 +24,15 @@ func main() {
 	fmt.Println(string(jsonData))
 }
 ```
+The result is:
+```JSON
+{
+    "email": "hi@example.com",
+    "name": "John Doe",
+    "phone": {
+        "mobil": "123-456-799",
+        "office": "964-587-154"
+    },
+    "title": "Front End Developer"
+}
+```
