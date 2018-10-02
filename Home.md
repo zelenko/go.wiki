@@ -39,4 +39,11 @@ Use _established conventions_ for programming in Go, such as **naming**, **forma
 * https://github.com/golang/go/wiki/Learn
 * https://github.com/golang/go/wiki/Training
 
+## Playgrounds and Sandboxes
+* https://go-sandbox.com/
+* https://play.golang.org/
+* https://www.tutorialspoint.com/execute_golang_online.php
+* http://www.compileonline.com/execute_golang_online.php
+* https://www.jdoodle.com/execute-go-online
+
 Copyright © 2018 Zelenko
