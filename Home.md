@@ -46,5 +46,6 @@ Use _established conventions_ for programming in Go, such as **naming**, **forma
 * http://www.compileonline.com/execute_golang_online.php
 * https://www.jdoodle.com/execute-go-online
 * https://goplay.space/
+* https://coderpad.io/sandbox
 
 Copyright © 2018 Zelenko
