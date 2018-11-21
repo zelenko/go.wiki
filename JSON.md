@@ -42,7 +42,6 @@ The same thing with formatting:
 package main
 
 import (
-	"bytes"
 	"encoding/json"
 	"fmt"
 )
@@ -56,17 +55,13 @@ func main() {
 		"office": "964-587-154",
 	}
 	data["email"] = "hi@example.com"
-	jsonData, err := json.Marshal(data)
-	if err != nil {
-		fmt.Println(err.Error())
-		return
-	}
-	var out bytes.Buffer
-	err = json.Indent(&out, jsonData, "", "  ")
-	if err != nil {
-		fmt.Println(err.Error())
-		return
-	}
-	fmt.Println(string(out.Bytes()))
+
+	fmt.Print(JSON(data))
 }
+
+func JSON(list interface{}) string {
+	result, _ := json.MarshalIndent(list, "", "  ")
+	return string(result)
+}
+
 ```
