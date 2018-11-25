@@ -28,7 +28,7 @@ Working on core infrastructure and user facing applications.
 * http://www.catonmat.net/
 * https://onlinerandomtools.com/generate-random-password
 
-## Struct can have blank fields (try in [playground](https://play.golang.org/p/hRqVwW2v9m9))
+## Struct can have blank fields (try in [playground](https://play.golang.org/p/mCo6KTxYd3V))
 ```go
 package main
 
@@ -39,8 +39,8 @@ func main() {
 		title     string
 		published uint16
 	}{
-		{title: "Go Recipes"},  // name only given
-		{"Go in Action", 2016}, // name and description given
+		{title: "Go Recipes"},  // title only given
+		{"Go in Action", 2016}, // title and year given
 	} {
 		fmt.Printf(book.title+":\t%+v\n", book)
 	}
