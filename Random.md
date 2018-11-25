@@ -27,3 +27,24 @@ Working on core infrastructure and user facing applications.
 ## Converting stuff
 * http://www.catonmat.net/
 * https://onlinerandomtools.com/generate-random-password
+
+## Struct can have blank fields (try in [playground](https://play.golang.org/p/hRqVwW2v9m9))
+```go
+package main
+
+import "fmt"
+
+func main() {
+	for _, book := range []struct {
+		title     string
+		published uint16
+	}{
+		{title: "Go Recipes"},  // name only given
+		{"Go in Action", 2016}, // name and description given
+	} {
+		fmt.Printf(book.title+":\t%+v\n", book)
+	}
+}
+// Go Recipes:	{title:Go Recipes published:0}
+// Go in Action:	{title:Go in Action published:2016}
+```
