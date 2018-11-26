@@ -48,3 +48,8 @@ func main() {
 // Go Recipes:	{title:Go Recipes published:0}
 // Go in Action:	{title:Go in Action published:2016}
 ```
+
+## Create Presentation (PowerPoint alternative)
+`go get golang.org/x/tools/cmd/present`
+
+`go build golang.org/x/tools/cmd/present`
