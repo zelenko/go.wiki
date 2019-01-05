@@ -11,6 +11,8 @@ resp, err := http.PostForm("http://example.com/form",
 
 update all packages: `go get -u all`
 
+format code: `gofmt -s -w .`
+
 Working on core infrastructure and user facing applications.
 
 
