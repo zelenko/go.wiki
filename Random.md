@@ -55,3 +55,22 @@ func main() {
 `go get golang.org/x/tools/cmd/present`
 
 `go build golang.org/x/tools/cmd/present`
+
+# Valid Input
+```go
+func validateInput(input string) bool {
+	switch input {
+	case "Option1", "OPtion2", "valid1", "valid2", "valid3":
+		return true
+	}
+	return false
+}
+```
+
+## AlphaNumeeric
+```go
+func alphaNumeric(input string) string {
+	reg, _ := regexp.Compile("[^a-zA-Z0-9]+")
+	return reg.ReplaceAllString(input, "")
+}
+```
