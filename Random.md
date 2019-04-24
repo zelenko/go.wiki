@@ -51,14 +51,14 @@ func main() {
 // Go in Action:	{title:Go in Action published:2016}
 ```
 
-## Create Presentation (PowerPoint alternative)
+### Create Presentation (PowerPoint alternative)
 `go get golang.org/x/tools/cmd/present`
 
 `go build golang.org/x/tools/cmd/present`
 
-# Valid Input
+### Validate Input
 ```go
-func validateInput(input string) bool {
+func validInput(input string) bool {
 	switch input {
 	case "Option1", "OPtion2", "valid1", "valid2", "valid3":
 		return true
@@ -67,10 +67,14 @@ func validateInput(input string) bool {
 }
 ```
 
-## AlphaNumeeric
+### AlphaNumeeric
 ```go
 func alphaNumeric(input string) string {
 	reg, _ := regexp.Compile("[^a-zA-Z0-9]+")
 	return reg.ReplaceAllString(input, "")
 }
 ```
+
+### Go GUI apps on Windows
+- https://github.com/tadvi/winc
+- https://golangexample.com/common-library-for-go-gui-apps-on-windows/
