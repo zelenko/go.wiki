@@ -67,7 +67,7 @@ func validInput(input string) bool {
 }
 ```
 
-### AlphaNumeeric
+### AlphaNumeric
 ```go
 func alphaNumeric(input string) string {
 	reg, _ := regexp.Compile("[^a-zA-Z0-9]+")
