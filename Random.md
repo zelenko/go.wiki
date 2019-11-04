@@ -22,8 +22,11 @@ Working on core infrastructure and user facing applications.
 [![release](https://img.shields.io/badge/release-v2017--12--04-blue.svg)](http://zelenko.github.io/)
 [![mit](https://img.shields.io/github/license/mashape/apistatus.svg?maxAge=2592000)](#)
 
-## Tools
+## VS Code Extensions
 * https://github.com/SchoofsKelvin/vscode-sshfs
+* https://marketplace.visualstudio.com/items?itemName=formulahendry.code-runner
+* https://marketplace.visualstudio.com/items?itemName=rokoroku.vscode-theme-darcula
+* https://marketplace.visualstudio.com/items?itemName=ms-vscode.Go
 
 ## Documentation
 * https://zealdocs.org/download.html#windows
