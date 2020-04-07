@@ -22,6 +22,8 @@ Working on core infrastructure and user facing applications.
 [![release](https://img.shields.io/badge/release-v2017--12--04-blue.svg)](http://zelenko.github.io/)
 [![mit](https://img.shields.io/github/license/mashape/apistatus.svg?maxAge=2592000)](#)
 
+https://gitmemory.com/zelenko/go
+
 ## Tools
 * https://repl.it/languages
 
