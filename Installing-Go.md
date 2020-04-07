@@ -73,3 +73,14 @@ To use it run:
 golint ./...
 ```
 
+## Go tools
+-  gocode
+-  gopkgs
+-  go-outline
+-  go-symbols
+-  guru
+-  gorename
+-  dlv
+-  godef
+-  goreturns
+-  golint
