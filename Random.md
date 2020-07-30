@@ -26,6 +26,7 @@ https://gitmemory.com/zelenko/go
 
 ## Tools
 * https://repl.it/languages
+* [Github ssh setup](https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
 
 ## VS Code Extensions
 * https://github.com/SchoofsKelvin/vscode-sshfs
