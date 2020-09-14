@@ -87,6 +87,11 @@ func alphaNumeric(input string) string {
 }
 ```
 
+### Convert string to uint64
+```go
+newNumber, err := strconv.ParseUint("100", 10, 64)
+```
+
 ### Go GUI apps on Windows
 - https://github.com/tadvi/winc
 - https://golangexample.com/common-library-for-go-gui-apps-on-windows/
