@@ -41,6 +41,7 @@ https://gitmemory.com/zelenko/go
 ## Converting stuff
 * http://www.catonmat.net/
 * https://onlinerandomtools.com/generate-random-password
+* https://github.com/yt-dlp/yt-dlp/
 
 ## Struct can have blank fields (try in [playground](https://play.golang.org/p/mCo6KTxYd3V))
 ```go
