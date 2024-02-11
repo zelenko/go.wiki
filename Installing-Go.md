@@ -12,13 +12,14 @@ Packages are downloaded into folder specified in the `$GOPATH` system varible:
 
 `go get -u gopkg.in/mgo.v2`
 
-The 'go get' command requires that the `git` is [installed](https://git-scm.com/download/win) on Windows.
+The 'go get' command requires that the `git` is [installed](https://git-scm.com/download/win) on Windows. `$GOPATH` has `bin`, `pkg` sub-directories.
 
 ---
 
 ## Build on Linux
 * `export GOPATH=/var/go/web/`
 * `echo $GOPATH`
+
 ```
 GOOS=linux GOARCH=amd64 go build -o web
 ```
