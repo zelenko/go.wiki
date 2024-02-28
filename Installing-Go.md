@@ -54,6 +54,28 @@ export GOPROXY=https://proxy.golang.org,direct
 
 `echo $GOROOT`
 
+## Installing GO on RedHat
+```
+# .bash_profile
+
+# Get the aliases and functions
+if [ -f ~/.bashrc ]; then
+        . ~/.bashrc
+fi
+
+# User specific environment and startup programs
+
+PATH=$PATH:$HOME/.local/bin:$HOME/bin:$HOME/go/bin
+
+
+export GOPROXY=https://proxy.golang.org,direct
+export GOPATH='/home/username/go'
+export GOROOT='/usr/lib/golang'
+
+export PATH
+unset USERNAME                      
+```
+
 ## Installing GO on Windows
 After [downloading](https://golang.org/dl/) and installing, specify where the code is stored in system variable.  CLI command: `set GOPATH=F:\GoCode`
 
