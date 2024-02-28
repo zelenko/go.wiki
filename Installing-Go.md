@@ -65,7 +65,7 @@ fi
 
 # User specific environment and startup programs
 
-PATH=$PATH:$HOME/.local/bin:$HOME/bin:$HOME/go/bin
+PATH=$PATH:$HOME/.local/bin:$HOME/bin:$GOPATH/bin
 
 
 export GOPROXY=https://proxy.golang.org,direct
@@ -108,3 +108,7 @@ golint ./...
 -  godef
 -  goreturns
 -  golint
+
+To install and run tools, `$GOPATH/bin` must be added to `$PATH`.
+* go install golang.org/x/tools/cmd/goimports@latest
+* go install golang.org/x/tools/cmd/present@latest
