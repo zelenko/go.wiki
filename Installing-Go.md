@@ -7,13 +7,6 @@
 * https://www.youtube.com/watch?v=PZTnp8rDnl0 Web Programming with the Go Programming Language
 * https://devhints.io/go Go cheatsheet
 
-## Download GO Packages
-Packages are downloaded into folder specified in the `$GOPATH` system varible:
-
-`go get -u gopkg.in/mgo.v2`
-
-The 'go get' command requires that the `git` is [installed](https://git-scm.com/download/win) on Windows. `$GOPATH` has `bin`, `pkg` sub-directories.  `$GOROOT`/src is where the source code for the standard library lives.
-
 ---
 
 ## Build on Linux
@@ -33,7 +26,7 @@ GOOS=linux GOARCH=amd64 go build -o web
 ```
 go build -o hello.exe hello.go
 ```
-[List of GOOS/GOARCH supported by Go](https://gist.github.com/asukakenji/f15ba7e588ac42795f421b48b8aede63#go-golang-goos-and-goarch)
+[List of GOOS/GOARCH supported by Go](https://gist.github.com/asukakenji/f15ba7e588ac42795f421b48b8aede63)
 
 ## Installing GO on Debian
 ```
@@ -69,7 +62,10 @@ PATH=$PATH:$HOME/.local/bin:$HOME/bin:$GOPATH/bin
 
 
 export GOPROXY=https://proxy.golang.org,direct
+# $GOPATH has bin, pkg sub-directories.
 export GOPATH='/home/username/go'
+
+# $GOROOT/src is where the source code for the standard library lives.
 export GOROOT='/usr/lib/golang'
 
 export PATH
@@ -77,38 +73,14 @@ unset USERNAME
 ```
 
 ## Installing GO on Windows
-After [downloading](https://golang.org/dl/) and installing, specify where the code is stored in system variable.  CLI command: `set GOPATH=F:\GoCode`
+After [downloading](https://go.dev/dl/) and installing, specify where the code is stored in system variable.  CLI command: `set GOPATH=F:\GoCode`
 
 Check existing variables `go env`.  Check current version `go version`.
 
-## Installing golint
-To download it run:
-```
-go get -u github.com/golang/lint/golint
-```
-
-To build it run:
-```
-go build github.com/golang/lint/golint
-```
-
-To use it run:
-```
-golint ./...
-```
-
 ## Go tools
--  gocode
--  gopkgs
--  go-outline
--  go-symbols
--  guru
--  gorename
--  dlv
--  godef
--  goreturns
--  golint
-
-To install and run tools, `$GOPATH/bin` must be added to `$PATH`.
-* go install golang.org/x/tools/cmd/goimports@latest
-* go install golang.org/x/tools/cmd/present@latest
+To install and run [tools](https://cs.opensource.google/go/x/tools), `$GOPATH/bin` must be added to `$PATH`.
+* `go install golang.org/x/tools/cmd/goimports@latest`
+* `go install golang.org/x/tools/cmd/present@latest`
+* `go install golang.org/x/tools/cmd/gonew@latest`
+* `go install golang.org/x/lint/golint@latest`
+* `go install github.com/mgechev/revive@latest`
