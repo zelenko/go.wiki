@@ -81,6 +81,7 @@ Check existing variables `go env`.  Check current version `go version`.
 To install and run [tools](https://cs.opensource.google/go/x/tools), `$GOPATH/bin` must be added to `$PATH`.
 * `go install golang.org/x/tools/cmd/goimports@latest`
 * `go install golang.org/x/tools/cmd/present@latest`
+* `go install golang.org/x/tools/cmd/godoc@latest` `godoc -http :8080`
 * `go install golang.org/x/tools/cmd/gonew@latest`
 * `go install golang.org/x/lint/golint@latest`
 * `go install github.com/mgechev/revive@latest`
