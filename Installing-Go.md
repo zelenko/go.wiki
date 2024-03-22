@@ -84,4 +84,5 @@ To install and run [tools](https://cs.opensource.google/go/x/tools), `$GOPATH/bi
 * `go install golang.org/x/tools/cmd/godoc@latest` `godoc -http :8080`
 * `go install golang.org/x/tools/cmd/gonew@latest`
 * `go install golang.org/x/lint/golint@latest`
+* `go install github.com/cortesi/modd/cmd/modd@latest`
 * `go install github.com/mgechev/revive@latest`
